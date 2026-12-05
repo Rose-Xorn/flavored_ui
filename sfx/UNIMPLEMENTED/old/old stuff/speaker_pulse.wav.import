@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ctke3eodxxqou"
+path="res://.godot/imported/speaker_pulse.wav-92e66af1916a63158efaa36255a03c81.sample"
+
+[deps]
+
+source_file="res://sfx/UNIMPLEMENTED/old/old stuff/speaker_pulse.wav"
+dest_files=["res://.godot/imported/speaker_pulse.wav-92e66af1916a63158efaa36255a03c81.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

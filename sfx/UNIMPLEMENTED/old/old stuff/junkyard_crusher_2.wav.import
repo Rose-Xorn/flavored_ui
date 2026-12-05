@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cr1f8xf7onhg7"
+path="res://.godot/imported/junkyard_crusher_2.wav-f865dc88a68c66e7aa59e3bb8c5183c4.sample"
+
+[deps]
+
+source_file="res://sfx/UNIMPLEMENTED/old/old stuff/junkyard_crusher_2.wav"
+dest_files=["res://.godot/imported/junkyard_crusher_2.wav-f865dc88a68c66e7aa59e3bb8c5183c4.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

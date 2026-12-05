@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ds8qystva5f17"
+path="res://.godot/imported/junkyard_mid_boss_growl.wav-754bf6e9496fc7ab1b010171a7c3c88b.sample"
+
+[deps]
+
+source_file="res://sfx/UNIMPLEMENTED/old/old stuff/junkyard_mid_boss_growl.wav"
+dest_files=["res://.godot/imported/junkyard_mid_boss_growl.wav-754bf6e9496fc7ab1b010171a7c3c88b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dilph34rbbxj8"
+path="res://.godot/imported/walker_jump.wav-99511cf7c808400a332f72f9974fbee8.sample"
+
+[deps]
+
+source_file="res://sfx/UNIMPLEMENTED/old/old stuff/walker_jump.wav"
+dest_files=["res://.godot/imported/walker_jump.wav-99511cf7c808400a332f72f9974fbee8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
