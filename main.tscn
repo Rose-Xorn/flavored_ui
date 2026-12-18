@@ -3,24 +3,17 @@
 [ext_resource type="Script" uid="uid://ybtsddm404k8" path="res://main.gd" id="1_ig7tw"]
 [ext_resource type="Script" uid="uid://d10iardvkol8l" path="res://main_title.gd" id="2_0xm2m"]
 [ext_resource type="Script" uid="uid://c4cse21bryaaj" path="res://main_menu.gd" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://b256oeriokal" path="res://ext_button.tscn" id="4_5vw27"]
+[ext_resource type="AudioStream" uid="uid://dgfive55lu8ip" path="res://menu_nav.wav" id="5_272bh"]
+[ext_resource type="AudioStream" uid="uid://dkmpwfo1a0bh7" path="res://menu_select.wav" id="6_5vw27"]
+[ext_resource type="AudioStream" uid="uid://fny02vibmn8k" path="res://menu_cancel.wav" id="7_kek77"]
+
+[sub_resource type="Theme" id="Theme_s8s4j"]
+Button/sounds/focus_sound = ExtResource("5_272bh")
+Button/sounds/hover_sound = ExtResource("5_272bh")
+Button/sounds/pressed_sound = ExtResource("6_5vw27")
 
 [sub_resource type="Animation" id="Animation_ig7tw"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath(".:visible")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
-
-[sub_resource type="Animation" id="Animation_0xm2m"]
-resource_name = "default"
 length = 0.06666667
 loop_mode = 1
 tracks/0/type = "value"
@@ -30,10 +23,39 @@ tracks/0/path = NodePath(".:visible")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.03333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
 "times": PackedFloat32Array(0, 0.033333335),
 "transitions": PackedFloat32Array(1, 1),
 "update": 1,
-"values": [false, true]
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_0xm2m"]
+resource_name = "default"
+length = 0.06666667
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_h2yge"]
@@ -49,6 +71,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = SubResource("Theme_s8s4j")
 script = ExtResource("1_ig7tw")
 
 [node name="MainTitle" type="Control" parent="." unique_id=282077199]
@@ -103,6 +126,7 @@ script = ExtResource("3_h2yge")
 metadata/_custom_type_script = "uid://cvrfwq615dgj2"
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MainMenu" unique_id=1093697022]
+clip_contents = true
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -116,14 +140,60 @@ offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Start" type="Button" parent="MainMenu/VBoxContainer" unique_id=796701843]
+[node name="Start" parent="MainMenu/VBoxContainer" unique_id=973538176 instance=ExtResource("4_5vw27")]
 layout_mode = 2
-text = "Start"
 
-[node name="Options" type="Button" parent="MainMenu/VBoxContainer" unique_id=131079703]
+[node name="Options" parent="MainMenu/VBoxContainer" unique_id=980069001 instance=ExtResource("4_5vw27")]
 layout_mode = 2
 text = "Options"
 
-[node name="Exit" type="Button" parent="MainMenu/VBoxContainer" unique_id=488004563]
+[node name="Exit" parent="MainMenu/VBoxContainer" unique_id=1839595339 instance=ExtResource("4_5vw27")]
 layout_mode = 2
 text = "Exit"
+
+[node name="FileSelect" type="Control" parent="." unique_id=1641220198]
+physics_interpolation_mode = 0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 320.0
+offset_top = 180.0
+offset_right = 320.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3_h2yge")
+metadata/_custom_type_script = "uid://cvrfwq615dgj2"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="FileSelect" unique_id=1494974656]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="File1" parent="FileSelect/VBoxContainer" unique_id=1933351380 instance=ExtResource("4_5vw27")]
+layout_mode = 2
+text = "File 1"
+
+[node name="File2" parent="FileSelect/VBoxContainer" unique_id=530940127 instance=ExtResource("4_5vw27")]
+layout_mode = 2
+text = "File 2"
+
+[node name="File3" parent="FileSelect/VBoxContainer" unique_id=1834476377 instance=ExtResource("4_5vw27")]
+layout_mode = 2
+text = "File 3"
+
+[node name="MenuCancel" type="AudioStreamPlayer" parent="." unique_id=1718862366]
+unique_name_in_owner = true
+stream = ExtResource("7_kek77")
+
+[connection signal="pressed" from="MainMenu/VBoxContainer/Exit" to="MainMenu" method="_on_exit_pressed"]
